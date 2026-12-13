@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "fiercely.joinmc.world",
-    "port": 25440,
+    "ip": "FiercelyMC.aternos.me",
+    "port": 33437,
     "version": "1.20.1",
     "try-creative": false
   },
