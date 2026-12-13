@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "WarriorSMPres2.aternos.me",
-    "port": 12214,
+    "ip": "fiercely.joinmc.world",
+    "port": 25440,
     "version": "1.20.1",
     "try-creative": false
   },
